@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "725553201092",
+    "firebase_url": "https://ruben-clevertap-default-rtdb.firebaseio.com",
+    "project_id": "ruben-clevertap",
+    "storage_bucket": "ruben-clevertap.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725553201092:android:101c289a418c9f25dfee91",
+        "android_client_info": {
+          "package_name": "com.example.clevertaplab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUBEa4NJu-Ur7EemFdNKPfocIkhV9kww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725553201092:android:f587ec14671b8ffcdfee91",
+        "android_client_info": {
+          "package_name": "com.example.ct_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUBEa4NJu-Ur7EemFdNKPfocIkhV9kww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725553201092:android:b8cc34307f38ce08dfee91",
+        "android_client_info": {
+          "package_name": "com.example.customrendering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUBEa4NJu-Ur7EemFdNKPfocIkhV9kww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725553201092:android:ea3a1f609b999550dfee91",
+        "android_client_info": {
+          "package_name": "com.example.ruben"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUBEa4NJu-Ur7EemFdNKPfocIkhV9kww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725553201092:android:4b783280894b4e19dfee91",
+        "android_client_info": {
+          "package_name": "com.example.ruben_clevertap_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJUBEa4NJu-Ur7EemFdNKPfocIkhV9kww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

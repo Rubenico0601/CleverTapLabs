@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Card -->
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+
+    <!-- Button -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_radius">14dp</dimen>
+
+    <!-- Icon -->
+    <dimen name="icon_size_sm">24dp</dimen>
+    <dimen name="icon_size_md">44dp</dimen>
+    <dimen name="icon_size_lg">64dp</dimen>
+
+    <!-- Text -->
+    <dimen name="text_size_xs">11sp</dimen>
+    <dimen name="text_size_sm">13sp</dimen>
+    <dimen name="text_size_md">15sp</dimen>
+    <dimen name="text_size_lg">18sp</dimen>
+    <dimen name="text_size_xl">24sp</dimen>
+    <dimen name="text_size_xxl">32sp</dimen>
+</resources>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg_primary">
+
+    <!-- MAIN CONTENT AREA (behind everything) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <!-- Spacer for collapsed rail width -->
+        <View
+            android:layout_width="72dp"
+            android:layout_height="match_parent" />
+
+        <!-- Fragment container takes remaining space -->
+        <FrameLayout
+            android:id="@+id/screenContainer"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+    <!-- SCRIM (dim overlay when menu expanded) -->
+    <View
+        android:id="@+id/scrimView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:clickable="true"
+        android:focusable="true"
+        android:visibility="gone" />
+
+    <!-- LEFT RAIL (overlays content when expanded) -->
+    <LinearLayout
+        android:id="@+id/railContainer"
+        android:layout_width="72dp"
+        android:layout_height="match_parent"
+        android:background="@color/nav_background"
+        android:elevation="8dp"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:id="@+id/btnToggleRail"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_nav_toggle"
+            android:clickable="true"
+            android:contentDescription="Toggle menu"
+            android:focusable="true"
+            android:padding="12dp"
+            android:scaleType="centerInside"
+            app:srcCompat="@drawable/ic_menu"
+            app:tint="@color/app_text_secondary" />
+
+        <com.google.android.material.navigationrail.NavigationRailView
+            android:id="@+id/navigationRail"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            app:itemActiveIndicatorStyle="@style/AppNavIndicator"
+            app:itemIconTint="@color/nav_item_color_selector"
+            app:itemTextColor="@color/nav_item_color_selector"
+            app:labelVisibilityMode="unlabeled"
+            app:menu="@menu/rail_menu" />
+
+    </LinearLayout>
+
+</FrameLayout>

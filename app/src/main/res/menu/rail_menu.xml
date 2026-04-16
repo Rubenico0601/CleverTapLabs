@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_events_user"
+        android:icon="@drawable/ic_user"
+        android:title="Events and User" />
+
+    <item
+        android:id="@+id/nav_inapp"
+        android:icon="@drawable/ic_inapp"
+        android:title="In-App" />
+
+    <item
+        android:id="@+id/nav_inbox"
+        android:icon="@drawable/ic_inbox"
+        android:title="App Inbox" />
+
+    <item
+        android:id="@+id/nav_native_display"
+        android:icon="@drawable/ic_native_display"
+        android:title="Native Display" />
+
+    <item
+        android:id="@+id/nav_product_experience"
+        android:icon="@drawable/ic_product_experience"
+        android:title="Product Exp" />
+
+    <item
+        android:id="@+id/nav_promos"
+        android:icon="@drawable/ic_promos"
+        android:title="Promos API" />
+</menu>
