@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">CleverTapLab</string>
+    <string name="app_name_halloween">Spooky Lab</string>
+    <string name="app_name_diwali">Diwali Lab</string>
+    <string name="app_name_christmas">Festive Lab</string>
 </resources>

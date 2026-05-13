@@ -72,6 +72,10 @@ public class MyApplication extends Application {
             // Initialize ThemeManager for Remote Config
             ThemeManager.getInstance().init(getApplicationContext(), cleverTapInstance);
             Log.d(TAG, "✅ ThemeManager initialized");
+
+            // Initialize LauncherIconManager (PE-driven launcher icon switching)
+            LauncherIconManager.getInstance().init(getApplicationContext(), cleverTapInstance);
+            Log.d(TAG, "✅ LauncherIconManager initialized");
         } else {
             Log.e(TAG, "❌ CleverTap instance is NULL");
         }

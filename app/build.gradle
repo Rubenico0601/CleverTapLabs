@@ -51,6 +51,9 @@ dependencies {
     implementation 'androidx.viewpager:viewpager:1.0.0'
     implementation 'com.github.bumptech.glide:glide:4.16.0'
 
+    // Needed for ProcessLifecycleOwner used by LauncherIconManager
+    implementation 'androidx.lifecycle:lifecycle-process:2.7.0'
+
     // Optional: For audio/video inbox messages (AndroidX Media3)
     implementation "androidx.media3:media3-exoplayer:1.2.1"
     implementation "androidx.media3:media3-exoplayer-hls:1.2.1"
