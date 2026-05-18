@@ -1,3 +1,5 @@
+> **Showcase:** A complete, runnable Android sample for this guide lives at **[github.com/Rubenico0601/CleverTapLabs](https://github.com/Rubenico0601/CleverTapLabs)** — clone it, plug in your CleverTap account ID/token, and switch launcher icons live from the PE dashboard.
+
 ## **Use cases**
 
 - Brands can refresh their app identity for **seasonal moments, regional festivals, partner co-branding, or limited-time campaigns** — without shipping a Play Store update.

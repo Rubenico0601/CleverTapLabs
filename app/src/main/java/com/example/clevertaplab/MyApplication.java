@@ -16,6 +16,11 @@ public class MyApplication extends Application {
 
     private static final String TAG = "CT_Application";
 
+    // Flip to true to re-enable the PE-driven icon path. Disabled while we
+    // verify the Native Display path in isolation so PE values can't race
+    // with ND signals on ON_STOP.
+    private static final boolean ENABLE_PE_ICON_PATH = false;
+
     // ✅ Foreground Activity reference (for showing dialogs)
     private static WeakReference<Activity> currentActivityRef;
 
@@ -73,9 +78,24 @@ public class MyApplication extends Application {
             ThemeManager.getInstance().init(getApplicationContext(), cleverTapInstance);
             Log.d(TAG, "✅ ThemeManager initialized");
 
-            // Initialize LauncherIconManager (PE-driven launcher icon switching)
-            LauncherIconManager.getInstance().init(getApplicationContext(), cleverTapInstance);
-            Log.d(TAG, "✅ LauncherIconManager initialized");
+            // Install app-scoped Native Display dispatcher so multiple subscribers
+            // (icon controller, fragment) can coexist without stealing the listener slot.
+            DisplayUnitDispatcher.getInstance().install(cleverTapInstance);
+            Log.d(TAG, "✅ DisplayUnitDispatcher installed");
+
+            // PE-driven launcher icon switching (for accounts with the PE add-on).
+            if (ENABLE_PE_ICON_PATH) {
+                LauncherIconManager.getInstance().init(getApplicationContext(), cleverTapInstance);
+                Log.d(TAG, "✅ LauncherIconManager initialized");
+            } else {
+                Log.d(TAG, "⏭️ LauncherIconManager (PE path) disabled by flag");
+            }
+
+            // Native-Display-driven launcher icon switching (fallback for accounts
+            // without the PE add-on). Safe to run alongside the PE path — last
+            // signal to land before ON_STOP wins.
+            LauncherIconNDController.getInstance().init(getApplicationContext(), cleverTapInstance);
+            Log.d(TAG, "✅ LauncherIconNDController initialized");
         } else {
             Log.e(TAG, "❌ CleverTap instance is NULL");
         }

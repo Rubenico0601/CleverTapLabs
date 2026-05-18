@@ -89,12 +89,14 @@ public class NativeDisplayFragment extends Fragment implements DisplayUnitListen
         });
         recyclerDisplayUnits.setAdapter(adapter);
 
-        // Initialize CleverTap and register listener
+        // Initialize CleverTap and subscribe via the app-scoped dispatcher.
+        // (Calling setDisplayUnitListener directly here would clobber other
+        // subscribers like LauncherIconNDController.)
         cleverTap = CleverTapAPI.getDefaultInstance(requireContext());
         if (cleverTap != null) {
-            cleverTap.setDisplayUnitListener(this);
+            DisplayUnitDispatcher.getInstance().subscribe(this);
             tvStatus.setText("Listening");
-            Log.d(TAG, "DisplayUnitListener registered");
+            Log.d(TAG, "Subscribed to DisplayUnitDispatcher");
 
             // Load any existing display units
             loadDisplayUnits();
@@ -240,7 +242,6 @@ public class NativeDisplayFragment extends Fragment implements DisplayUnitListen
     @Override
     public void onDestroyView() {
         super.onDestroyView();
-        // Note: Don't set listener to null here as it might affect other parts of the app
-        // The listener is singleton and will be overwritten when another fragment registers
+        DisplayUnitDispatcher.getInstance().unsubscribe(this);
     }
 }

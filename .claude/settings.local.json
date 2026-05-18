@@ -10,7 +10,29 @@
       "Bash(rm:*)",
       "Bash(grep -r \"product_experience\\\\|ProductExperience\\\\|feature_flag\\\\|RemoteConfig\" /Users/ruben/AndroidStudioProjects/CleverTapLab2/app/src/main --include=*.xml --include=*.java)",
       "Bash(git init *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(echo \".claude/\")",
+      "Bash(git commit *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(GIT_CURL_VERBOSE=1 git push -u origin main)",
+      "Bash(git fetch *)",
+      "Bash(git rebase *)",
+      "Bash(git stash *)",
+      "Bash(git reset *)",
+      "Bash(adb devices *)",
+      "Bash(adb shell *)",
+      "Bash(./gradlew :app:compileDebugJavaWithJavac)",
+      "Bash(JAVA_HOME=\"/Applications/Android Studio.app/Contents/jbr/Contents/Home\" ./gradlew :app:compileDebugJavaWithJavac)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(rm -rf /Users/ruben/AndroidStudioProjects/CleverTapLabs-ND-Icon)",
+      "Bash(mkdir -p /Users/ruben/AndroidStudioProjects/CleverTapLabs-ND-Icon)",
+      "Bash(rsync -a --exclude=.git --exclude=build/ --exclude=.gradle/ --exclude=.idea/ --exclude=local.properties --exclude=app/build/ --exclude=*.iml /Users/ruben/AndroidStudioProjects/CleverTapLab2/ /Users/ruben/AndroidStudioProjects/CleverTapLabs-ND-Icon/)",
+      "Read(//Users/ruben/AndroidStudioProjects/**)",
+      "Bash(rm /Users/ruben/AndroidStudioProjects/CleverTapLabs-ND-Icon/app/src/main/java/com/example/clevertaplab/LauncherIconManager.java)",
+      "Bash(rm /Users/ruben/AndroidStudioProjects/CleverTapLabs-ND-Icon/docs/DYNAMIC_LAUNCHER_ICON_GUIDE.md)"
     ]
   }
 }
