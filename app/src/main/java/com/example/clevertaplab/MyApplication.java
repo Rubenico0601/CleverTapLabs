@@ -19,7 +19,12 @@ public class MyApplication extends Application {
     // Flip to true to re-enable the PE-driven icon path. Disabled while we
     // verify the Native Display path in isolation so PE values can't race
     // with ND signals on ON_STOP.
-    private static final boolean ENABLE_PE_ICON_PATH = false;
+    private static final boolean ENABLE_PE_ICON_PATH = true;
+
+    // Flip to true to re-enable the ND-driven icon path. Disabled so PE owns
+    // the icon decision and other ND campaigns (with non-icon KV pairs) can be
+    // tested without the icon controller competing on ON_STOP.
+    private static final boolean ENABLE_ND_ICON_PATH = false;
 
     // ✅ Foreground Activity reference (for showing dialogs)
     private static WeakReference<Activity> currentActivityRef;
@@ -83,6 +88,10 @@ public class MyApplication extends Application {
             DisplayUnitDispatcher.getInstance().install(cleverTapInstance);
             Log.d(TAG, "✅ DisplayUnitDispatcher installed");
 
+            // ND-driven celebration overlay (confetti / cannons / fireworks / rain).
+            CelebrationController.getInstance().init();
+            Log.d(TAG, "✅ CelebrationController initialized");
+
             // PE-driven launcher icon switching (for accounts with the PE add-on).
             if (ENABLE_PE_ICON_PATH) {
                 LauncherIconManager.getInstance().init(getApplicationContext(), cleverTapInstance);
@@ -94,8 +103,12 @@ public class MyApplication extends Application {
             // Native-Display-driven launcher icon switching (fallback for accounts
             // without the PE add-on). Safe to run alongside the PE path — last
             // signal to land before ON_STOP wins.
-            LauncherIconNDController.getInstance().init(getApplicationContext(), cleverTapInstance);
-            Log.d(TAG, "✅ LauncherIconNDController initialized");
+            if (ENABLE_ND_ICON_PATH) {
+                LauncherIconNDController.getInstance().init(getApplicationContext(), cleverTapInstance);
+                Log.d(TAG, "✅ LauncherIconNDController initialized");
+            } else {
+                Log.d(TAG, "⏭️ LauncherIconNDController (ND path) disabled by flag");
+            }
         } else {
             Log.e(TAG, "❌ CleverTap instance is NULL");
         }

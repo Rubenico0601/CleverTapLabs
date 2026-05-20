@@ -54,6 +54,9 @@ dependencies {
     // Needed for ProcessLifecycleOwner used by LauncherIconManager
     implementation 'androidx.lifecycle:lifecycle-process:2.7.0'
 
+    // Confetti / cannons / fireworks / rain overlay used by CelebrationController
+    implementation 'nl.dionsegijn:konfetti-xml:2.0.4'
+
     // Optional: For audio/video inbox messages (AndroidX Media3)
     implementation "androidx.media3:media3-exoplayer:1.2.1"
     implementation "androidx.media3:media3-exoplayer-hls:1.2.1"

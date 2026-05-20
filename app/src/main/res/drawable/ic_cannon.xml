@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- Barrel: drawn as a rotated rectangle pointing up-and-to-the-right -->
+    <group
+        android:pivotX="16"
+        android:pivotY="42"
+        android:rotation="-45">
+        <path
+            android:fillColor="#424242"
+            android:pathData="M14,37 L46,37 L46,47 L14,47 Z"/>
+        <path
+            android:fillColor="#616161"
+            android:pathData="M14,37 L46,37 L46,39 L14,39 Z"/>
+        <path
+            android:fillColor="#212121"
+            android:pathData="M44,35 L50,35 L50,49 L44,49 Z"/>
+    </group>
+
+    <!-- Carriage -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M4,42 L28,42 L25,50 L7,50 Z"/>
+
+    <!-- Wheel -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M7,50 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z"/>
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M11,50 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z"/>
+</vector>
